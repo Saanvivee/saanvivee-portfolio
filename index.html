@@ -6,7 +6,7 @@
 <title>Saanvi Vasdev | AI, Finance &amp; Technology</title>
 <meta name="description" content="Saanvi Vasdev — Computer Science (AI) student building at the intersection of artificial intelligence, finance and strategy.">
 <meta property="og:title" content="Saanvi Vasdev | AI, Finance &amp; Technology">
-<meta property="og:description" content="AI engineering, fintech projects, strategy and basketball. Explore the work and ideas of Saanvi Vasdev.">
+<meta property="og:description" content="AI engineering, fintech projects and strategy. Explore the work and ideas of Saanvi Vasdev.">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&family=Unbounded:wght@300;400;700;900&display=swap" rel="stylesheet">
@@ -1925,6 +1925,50 @@ html.soft-scroll{scroll-behavior:auto!important}
 .pcard-back .pc-tags{margin-top:auto;position:relative;z-index:1}
 .pcard-back .pc-hint{margin-top:12px}
 </style>
+<style id="mobile-fixes">
+/* ===== phones & small tablets ===== */
+@media(max-width:860px){
+  html,body{overflow-x:clip}
+  #hero{grid-template-columns:minmax(0,1fr)!important;gap:34px!important;padding:92px 18px 44px!important;min-height:0!important;align-items:start!important}
+  .hero-left{width:100%;max-width:300px;margin:0 auto!important}
+  .hero-right{min-width:0;width:100%}
+  .hero-arcade{display:none!important}
+  .hero-eyebrow{font-size:9px;letter-spacing:.22em;margin-bottom:14px}
+  .hero-eyebrow:before{width:20px;margin-right:10px}
+  #hero h1{font-size:clamp(44px,15vw,76px)!important;line-height:.96;letter-spacing:-.045em;word-break:normal;overflow-wrap:normal}
+  #hero h1 .accent{display:block}
+  .hero-tagline{font-size:17px;max-width:none}
+  .hero-typed{font-size:11px;min-height:2.6em}
+  .hero-intro{font-size:14.5px;line-height:1.7;max-width:none;margin-bottom:22px}
+  .hero-btns{gap:10px}
+  .hero-btns .btn-primary,.hero-btns .btn-outline{flex:1 1 150px;text-align:center;justify-content:center;padding:14px 16px}
+  .terminal-widget{max-width:100%;margin-top:26px}
+  .terminal-top{font-size:8px;gap:8px}
+  .terminal-top>span:last-child{display:none}
+  .terminal-chips{gap:6px;padding:10px 12px 0}
+  .terminal-chips button{padding:6px 10px;font-size:10px}
+  .terminal-form{padding:6px 12px 12px;gap:8px}
+  .terminal-prompt{font-size:10px;white-space:nowrap}
+  .terminal-form input{font-size:16px}  /* stops iOS zooming into the field */
+  .hero-status{font-size:8px;letter-spacing:.12em}
+  .hero-img-accent2{left:-8px}
+  .ticker-item{font-size:11px}
+  #intro .identity-strip{gap:8px 14px;font-size:8px;justify-content:flex-start}
+  .player-bar{margin:0 0 26px}
+  .pb-text span{max-width:none}
+  nav{padding-left:16px!important;padding-right:16px!important}
+}
+@media(max-width:860px){.sp-game{bottom:84px!important;right:14px!important}}
+@media(max-width:420px){
+  .hero-left{max-width:260px}
+  #hero{padding-top:84px!important}
+  .sp-name{font-size:clamp(40px,15.5vw,80px)}
+  .sp-eyebrow{font-size:8px;letter-spacing:.22em}
+  .sp-intro{font-size:11px;line-height:1.7;max-width:300px}
+  .sp-tag{font-size:14px}
+  .sp-skip{top:14px;right:14px;padding:9px 13px}
+}
+</style>
 </head>
 <body class="intro-lock">
 <div id="splash" role="presentation">
@@ -1935,7 +1979,7 @@ html.soft-scroll{scroll-behavior:auto!important}
     <div class="sp-name"><span class="sp-line" data-w="SAANVI"></span><span class="sp-line o" data-w="VASDEV"></span></div>
     <div class="sp-rule"></div>
     <p class="sp-tag">AI, finance &amp; the world beyond the screen</p>
-    <p class="sp-intro">Part builder, part strategist, always curious. I move between AI projects, financial thinking, basketball courts and new places.</p>
+    <p class="sp-intro">Part builder, part strategist, always curious. I move between AI projects, financial thinking and new places.</p>
   </div>
   <div class="sp-game" id="spGame"><b>GAME UNLOCKED</b> Take a shot <span>&#8600;</span></div>
   <button type="button" class="sp-skip" id="spSkip">Skip intro &#9656;</button>
@@ -2035,7 +2079,7 @@ html.soft-scroll{scroll-behavior:auto!important}
     <h1 class="fade-up">Saanvi<span class="accent">Vasdev</span></h1>
     <p class="hero-tagline fade-up">AI, finance &amp; the world beyond the screen</p>
     <p class="hero-typed fade-up">Currently exploring <b id="typed"></b><i class="typed-caret"></i></p>
-    <p class="hero-intro fade-up">Part builder, part strategist, always curious. I move between AI projects, financial thinking, basketball courts and new places — looking for interesting problems and better ways to solve them.</p>
+    <p class="hero-intro fade-up">Part builder, part strategist, always curious. I move between AI projects, financial thinking and new places — looking for interesting problems and better ways to solve them.</p>
     <div class="hero-btns fade-up">
       <a href="#projects" class="btn-primary"><span>View Work</span></a>
       <a href="#resume" class="btn-outline">Download Resume</a>
@@ -2089,10 +2133,10 @@ html.soft-scroll{scroll-behavior:auto!important}
 <!-- INTRO -->
 <section id="intro">
   <div class="identity-strip fade-up" aria-label="Interests">
-    <span>01 / AI &amp; BUILDING</span><span>02 / FINANCE &amp; MARKETS</span><span>03 / BASKETBALL</span><span>04 / TRAVEL &amp; CURIOSITY</span>
+    <span>01 / AI &amp; BUILDING</span><span>02 / FINANCE &amp; MARKETS</span><span>03 / TRAVEL &amp; CURIOSITY</span>
   </div>
   <div class="player-bar fade-up" aria-label="Player profile">
-    <div class="pb-text"><b>Saanvi Vasdev &middot; #44</b><span>This page is themed around basketball and AI, the two things that make my life fun. One has a hoop, the other has a loop.</span></div>
+    <div class="pb-text"><b>Saanvi Vasdev &middot; #44</b><span>Part builder, part strategist. Curious about AI, finance and everything in between.</span></div>
   </div>
   <div class="intro-text fade-up">
     "I'm a <strong>Computer Science (AI)</strong> student at IGDTUW interested in the intersection of technology, finance, and strategy. I build AI-led products, work on consulting and community initiatives, and enjoy turning complex problems into practical solutions."
@@ -2235,7 +2279,7 @@ html.soft-scroll{scroll-behavior:auto!important}
 
     <article class="pc-card">
       <div class="pc-media slot" data-slot="img/credit.png">
-        <img src="img/credit.png" alt="Credit Where Due project preview" loading="lazy" decoding="async" draggable="false">
+        <img src="" alt="Credit Where Due project preview" loading="lazy" decoding="async" draggable="false">
         <span class="pc-num">01</span>
         <div class="pc-brief"><p>An ML credit-scoring pipeline that gives thin-file MSMEs a fair, explainable shot at financing &mdash; built for NBFCs and banks.</p></div>
       </div>
@@ -2252,7 +2296,7 @@ html.soft-scroll{scroll-behavior:auto!important}
 
     <article class="pc-card">
       <div class="pc-media slot" data-slot="img/cypher.png">
-        <img src="img/cypher.png" alt="Cypher project preview" loading="lazy" decoding="async" draggable="false">
+        <img src="" alt="Cypher project preview" loading="lazy" decoding="async" draggable="false">
         <span class="pc-num">02</span>
         <div class="pc-brief"><p>Emotion-aware AI that reads stress and intent in insurance claims so urgent cases get prioritised, ethically.</p></div>
       </div>
@@ -2677,7 +2721,7 @@ html.soft-scroll{scroll-behavior:auto!important}
   <h2>Off the Clock<span class="orange-period">.</span></h2>
   <div class="know-me-intro fade-up">
     <p class="know-me-text">
-      Somewhere between a basketball court, a new city and a late-night rabbit hole. I love the discipline of sport, the patterns behind markets, the possibilities of AI, and the feeling of being somewhere unfamiliar.
+      Somewhere between a new city and a late-night rabbit hole. I love the discipline of sport, the patterns behind markets, the possibilities of AI, and the feeling of being somewhere unfamiliar.
     </p>
     <div class="know-me-facts">
       <div class="fact-item">
@@ -2827,7 +2871,7 @@ html.soft-scroll{scroll-behavior:auto!important}
   </div>
 </section>
 
-<div class="colophon fade-up"><b>Colophon</b><p>The orange is basketball leather (#ff6500). The number is 44, my jersey. The date is 13.10.2007, Hudson, New Jersey, where it started. Everything else is built around the court.</p></div>
+<div class="colophon fade-up"><b>Colophon</b><p>The orange is #ff6500. The number is 44. Everything else is built around curiosity.</p></div>
 
 <!-- FOOTER -->
 <footer>
@@ -2911,13 +2955,13 @@ document.querySelector('.ticker').addEventListener('mouseleave', () => ticker.st
   const C={
     help:()=>'Commands: '+Object.keys(C).join(', '),
     ls:()=>'projects/  experience/  skills/  awards/  about/  contact/  resume.pdf',
-    whoami:()=>'Saanvi Vasdev · CS (AI) @ IGDTUW · AI x finance x basketball',
+    whoami:()=>'Saanvi Vasdev · CS (AI) @ IGDTUW · AI x finance',
     projects:()=>{go('projects');return 'Credit Where Due · Cypher · Project Dhaan · RAG Research Review';},
     experience:()=>{go('career-chart');return 'EY GDS · 180 Degrees Consulting · Court 2 Capital';},
     leadership:()=>{go('leadership');return 'Hult Prize · Microsoft Student Chapter · Enactus · Delhi AI Grind';},
     skills:()=>{go('skills');return 'Technology · AI & Analytics · Finance & Business';},
     awards:()=>{go('awards');return 'SheFi Scholar · ShARE by CFA · Youth Parliament · Wharton Top 20';},
-    about:()=>{go('know-me');return 'Basketball, travel and curiosity.';},
+    about:()=>{go('know-me');return 'Travel, sport and curiosity.';},
     resume:()=>{go('resume');return 'Scrolling to the resume.';},
     contact:()=>{go('contact');return 'Opening the contact form below.';},
     github:()=>{open('https://github.com/Saanvivee','_blank','noopener');return 'Opening GitHub…';},
